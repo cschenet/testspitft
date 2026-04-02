@@ -532,5 +532,8 @@ int main(void)
     delay_ms(20);
     Motor_Enable();
     delay_ms(20);
-    Motor_MoveX(1,10000000);
+    for( ; ; ) {
+
+        Motor_MoveXZ(1,1000);
+    }
 }
